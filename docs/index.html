@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Fibralink Cableado Estructurado</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/Styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2997ff"/><stop offset="1" stop-color="#5ac8fa"/></linearGradient><linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#5ac8fa" stop-opacity="0"/><stop offset=".5" stop-color="#8fd8ff"/><stop offset="1" stop-color="#bf5af2"/></linearGradient></defs></svg>
+
+<header class="nav">
+ <div class="nav-in">
+  <a class="brand" href="#inicio" aria-label="Fibralink, ir al inicio">
+   <img src="img/logo.png" alt="" width="28" height="28">
+   Fibralink
+  </a>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="navList" aria-label="Menú"><span></span><span></span></button>
+  <nav aria-label="Principal"><ul id="navList">
+   <li><a class="l" href="#inicio">Inicio</a></li>
+   <li><a class="l" href="#servicios">Servicios</a></li>
+   <li><a class="l" href="#portafolio">Portafolio</a></li>
+   <li><a class="l" href="#nosotros">Nosotros</a></li>
+   <li><a class="l" href="#contacto">Contacto</a></li>
+   <li><a class="pill" href="#cotizacion">Cotizar</a></li>
+  </ul></nav>
+ </div>
+</header>
+
+<main>
+<section id="inicio" class="hero dk">
+ <canvas id="fiber" aria-hidden="true"></canvas>
+ <div class="hero-in" id="heroIn">
+  <h1 class="in1">La red que<br><i>nunca se nota.</i></h1>
+  <p class="in2">Cableado estructurado Cat 6A y fibra óptica OM3, certificado enlace por enlace.</p>
+  <div class="acts in3"><a class="pill" href="#cotizacion">Pedir cotización</a><a class="lnk" href="#portafolio">Ver proyectos</a></div>
+ </div>
+ <div class="scrollcue" aria-hidden="true"></div>
+</section>
+
+<section class="sec" aria-label="Nuestra idea">
+ <div class="wrap"><p class="stmt" id="stmt">Una red bien hecha desaparece. No se cae, no se satura, no se nota. Solo funciona, hoy y dentro de veinticinco años.</p></div>
+</section>
+
+<section id="servicios" class="sec g">
+ <div class="wrap wide">
+  <div class="center rv"><span class="eye">Servicios</span><h2>Todo lo que hay detrás<br>de una buena conexión.</h2><p class="sub">Diseñamos, instalamos y certificamos. Tú recibes una red lista para usarse y los planos para operarla.</p></div>
+  <div class="bento">
+   <article class="tile dark s7 rv"><div><span class="k">Cableado horizontal</span><h3>Cat 6A. Cada punto, al máximo.</h3><p>Datos, voz, CCTV y POS hasta el patch panel, con cada salida rotulada en ambos extremos.</p><span class="norm">TIA-568-C.2</span></div>
+    <svg class="vis" viewBox="0 0 420 90" aria-hidden="true"><path class="wire" d="M0 18 C60 -6 110 42 170 18 S280 -6 340 18 S400 40 420 18" stroke="#ff9f0a"/><path class="wire" style="animation-delay:-.6s" d="M0 38 C60 14 110 62 170 38 S280 14 340 38 S400 60 420 38" stroke="#30d158"/><path class="wire" style="animation-delay:-1.2s" d="M0 58 C60 34 110 82 170 58 S280 34 340 58 S400 80 420 58" stroke="#0a84ff"/><path class="wire" style="animation-delay:-1.8s" d="M0 78 C60 54 110 102 170 78 S280 54 340 78 S400 100 420 78" stroke="#a2845e"/></svg></article>
+   <article class="tile blue s5 rv" style="--d:.1s"><div><span class="k">Backbone</span><h3>Fibra OM3. 10 Gbps entre pisos.</h3><p>Fusiones, pigtails y panel de fibra entre los cuartos de telecomunicaciones.</p><span class="norm">TIA-568-C.3</span></div>
+    <svg class="vis" viewBox="0 0 300 100" aria-hidden="true"><path id="fp" d="M0 80 C90 10 160 110 300 20" fill="none" stroke="url(#fg)" stroke-width="5" stroke-linecap="round"/><circle r="6" fill="#fff"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#fp"/></animateMotion></circle><circle r="4" fill="#bf5af2"><animateMotion dur="2.6s" begin="-1.3s" repeatCount="indefinite"><mpath href="#fp"/></animateMotion></circle></svg></article>
+   <article class="tile rv"><div><span class="k">Canalización</span><h3>Bandejas, tubería y racks.</h3><p>Gabinetes de 42U y 24U instalados y ordenados.</p><span class="norm">TIA-569-B</span></div>
+    <svg class="vis" viewBox="0 0 240 80" aria-hidden="true"><g stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".55"><path d="M10 20h220M10 60h220"/><path d="M30 20v40M70 20v40M110 20v40M150 20v40M190 20v40M225 20v40"/></g><path class="wire" d="M10 40 C80 10 150 70 230 38" stroke="#0a84ff" stroke-width="5"/></svg></article>
+   <article class="tile rv" style="--d:.08s"><div><span class="k">Certificación</span><h3>Cada enlace, probado.</h3><p>Fluke DSX-8000 y un reporte individual por punto.</p><span class="norm">ISO/IEC 11801</span></div>
+    <svg class="vis" viewBox="0 0 240 80" aria-hidden="true"><circle cx="40" cy="40" r="30" fill="none" stroke="#30d158" stroke-width="5"/><path d="M26 41l10 10 20-22" fill="none" stroke="#30d158" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="48" font-family="ui-monospace,Menlo,monospace" font-size="22" font-weight="700" fill="currentColor">PASA</text></svg></article>
+   <article class="tile rv" style="--d:.16s"><div><span class="k">Documentación</span><h3>Rotulado y planos finales.</h3><p>Etiqueta en cada cable, cuadro de puertos y manual.</p><span class="norm">ANSI/TIA-606-B</span></div>
+    <svg class="vis" viewBox="0 0 240 80" aria-hidden="true"><rect x="10" y="14" width="190" height="52" rx="8" fill="#ffd60a"/><text x="24" y="46" font-family="ui-monospace,Menlo,monospace" font-size="19" font-weight="700" fill="#1d1d1f">PB-IDF1-A07</text><g stroke="#1d1d1f" stroke-width="2"><path d="M150 24v10M156 24v10M160 24v10M168 24v10M174 24v10M182 24v10"/></g></svg></article>
+   <article class="tile dark s12 rv"><div><span class="k">Garantía y mantenimiento</span><h3>Respaldo de hasta<br>25 años.</h3><p>Garantía de sistema del fabricante y visitas preventivas para que tu red siga como el primer día.</p><span class="norm">Panduit Certification Plus</span></div><div class="big25" aria-hidden="true">25</div></article>
+  </div>
+ </div>
+</section>
+
+<section id="proceso" class="story dk" aria-label="Cómo trabajamos">
+ <div class="stage">
+  <div class="steps" id="steps">
+   <div class="step on"><span class="n">1 de 4 · Levantamiento</span><h2>Primero entendemos tu edificio.</h2><p>Recorremos cada nivel contigo y definimos qué necesita cada área.</p></div>
+   <div class="step"><span class="n">2 de 4 · Diseño</span><h2>Cada punto, dibujado antes de instalarse.</h2><p>Planos, cuadro de puertos y un precio cerrado, sin sorpresas.</p></div>
+   <div class="step"><span class="n">3 de 4 · Instalación</span><h2>Por fases, sin frenar tu operación.</h2><p>Trabajamos en los horarios que tu negocio permite.</p></div>
+   <div class="step"><span class="n">4 de 4 · Certificación</span><h2>Probado, rotulado y documentado.</h2><p>Entregamos reportes por punto, planos finales y capacitación.</p></div>
+  </div>
+  <div class="dev" aria-hidden="true" id="dev">
+   <svg viewBox="0 0 200 200" class="on"><rect x="48" y="36" width="72" height="128" rx="8"/><path d="M66 64h36M66 92h36M66 120h36"/><circle cx="132" cy="128" r="28"/><path d="M152 148l28 28"/></svg>
+   <svg viewBox="0 0 200 200"><rect x="26" y="36" width="148" height="128" rx="12"/><path d="M26 78h148M26 122h148M76 36v128M126 36v128"/><path d="M50 146l26-24 50-44 26-22" stroke-dasharray="3 9"/><circle class="dot" cx="76" cy="122" r="6"/><circle class="dot" cx="126" cy="78" r="6"/></svg>
+   <svg viewBox="0 0 200 200"><path d="M20 152h160M20 118h160"/><path d="M44 118v34M84 118v34M124 118v34M164 118v34"/><path d="M20 98C70 40 110 140 180 70"/><circle class="dot" cx="180" cy="70" r="6"/></svg>
+   <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="72"/><path d="M66 102l25 25 44-52"/></svg>
+  </div>
+ </div>
+ <div class="pbar" aria-hidden="true"><i id="pfill"></i></div>
+</section>
+
+<section class="sec" aria-label="Cifras">
+ <div class="wrap center">
+  <h2 class="rv">Hechos, no promesas.</h2>
+  <div class="nums">
+   <div class="rv"><b><span class="cu" data-to="4270">0</span></b><span>puntos de red instalados</span></div>
+   <div class="rv" style="--d:.08s"><b><span class="cu" data-to="6">0</span></b><span>proyectos entregados</span></div>
+   <div class="rv" style="--d:.16s"><b><span class="cu" data-to="100">0</span>%</b><span>de enlaces certificados</span></div>
+   <div class="rv" style="--d:.24s"><b><span class="cu" data-to="25">0</span></b><span>años de garantía máxima</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="portafolio" class="sec dk" style="padding-bottom:clamp(48px,7vw,90px)">
+ <div class="wrap wide">
+  <div class="car-head rv">
+   <div><span class="eye">Portafolio</span><h2>Proyectos que ya están<br>funcionando.</h2></div>
+   <div class="arrows"><button id="prev" aria-label="Proyecto anterior" disabled>‹</button><button id="next" aria-label="Proyecto siguiente">›</button></div>
+  </div>
+ </div>
+ <div class="track" id="track" tabindex="0" aria-label="Proyectos, desplázate horizontalmente"></div>
+ <div class="wrap wide"><p class="note">Los clientes y proyectos de este portafolio son ilustrativos, creados para el prototipo académico de Fibralink.</p></div>
+</section>
+
+<section id="versalles" class="sec g">
+ <div class="wrap wide">
+  <div class="rv"><span class="eye">Caso en diseño</span><h2>Centro Comercial VERSALLES.</h2><p class="sub">Propuesta técnica de tres niveles: 80 locales, 460 puntos de red y 45 días hábiles de ejecución.</p></div>
+  <div class="tabs rv" role="tablist" aria-label="Planos del proyecto" id="tabs">
+   <button role="tab" id="t-pb" aria-selected="true" aria-controls="viewer" data-k="pb">Planta baja</button>
+   <button role="tab" id="t-n1" aria-selected="false" aria-controls="viewer" data-k="n1" tabindex="-1">Primer nivel</button>
+   <button role="tab" id="t-n2" aria-selected="false" aria-controls="viewer" data-k="n2" tabindex="-1">Segundo nivel</button>
+   <button role="tab" id="t-log" aria-selected="false" aria-controls="viewer" data-k="log" tabindex="-1">Diagrama lógico</button>
+  </div>
+  <div class="view rv" id="viewer" role="tabpanel" aria-labelledby="t-pb">
+
+   <div class="gals">
+    <!-- ===== IMÁGENES =====
+         Pega tus imágenes dentro del grupo (div.gal) de cada pestaña, una <img> por imagen:
+         <img src="img/mi-imagen.jpg" alt="Descripción de la imagen">
+         El estilo las acomoda solo: 1 sola = ancho completo · 2 = en dos columnas ·
+         3, 5, 7... = la primera grande y el resto en pares · en el celular = una columna.
+         Puedes poner tantas como quieras. -->
+
+    <div class="gal" id="g-pb">
+     <img src="img/plano_planta_baja.png" alt="Plano de planta baja con 40 locales, ductos, bandejas y cámaras">
+    </div>
+
+    <div class="gal" id="g-n1" hidden>
+     <img src="img/plano_primer_nivel.png" alt="Plano del primer nivel con 30 locales">
+    </div>
+
+    <div class="gal" id="g-n2" hidden>
+     <img src="img/plano_segundo_nivel.png" alt="Plano del segundo nivel con patio de comidas, oficinas y cuarto principal">
+    </div>
+
+    <div class="gal" id="g-log" hidden>
+     <img src="img/diagrama_logico.png" alt="Diagrama lógico de red con enlaces a internet, núcleo, tres IDF y VLAN">
+    </div>
+   </div>
+
+   <div class="vf" id="facts"></div>
+  </div>
+ </div>
+</section>
+
+<section id="nosotros" class="sec">
+ <div class="wrap">
+  <div class="center rv"><span class="eye">Nosotros</span><h2>Conectamos tu negocio,<br>y lo dejamos documentado.</h2></div>
+  <div class="about">
+   <div class="rv"><h3>Misión</h3><p>Entregar infraestructura de red confiable, certificada y bien documentada que mantenga en marcha la operación de nuestros clientes.</p><h3>Visión</h3><p>Ser la empresa de cableado estructurado de referencia en Panamá por su calidad técnica y su cumplimiento de plazos.</p></div>
+   <ul class="plist rv" style="--d:.1s">
+    <li><i>✓</i><div><b>Todos los enlaces con reporte</b><span>No entregamos un punto sin su certificación.</span></div></li>
+    <li><i>✓</i><div><b>Cada cable rotulado</b><span>Etiquetas legibles según ANSI/TIA-606-B.</span></div></li>
+    <li><i>✓</i><div><b>Planos finales y manual</b><span>Documentamos lo que realmente quedó instalado.</span></div></li>
+    <li><i>✓</i><div><b>Garantía de hasta 25 años</b><span>Respaldada por el fabricante del sistema.</span></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="cotizacion" class="sec g">
+ <div class="wrap wide">
+  <div class="center rv"><span class="eye">Cotización</span><h2>Arma tu cotización<br>en cuatro pasos.</h2><p class="sub">Elige, ajusta y mira el estimado cambiar al instante.</p></div>
+  <div class="qgrid">
+   <div class="rv">
+    <form id="qf" class="card wiz" novalidate>
+     <ol class="stepper" id="stepper" aria-label="Pasos de la cotización">
+      <li class="cur"><button type="button" data-s="1" aria-current="step"><span><small>Paso 1</small>Proyecto</span></button></li>
+      <li><button type="button" data-s="2"><span><small>Paso 2</small>Tamaño</span></button></li>
+      <li><button type="button" data-s="3"><span><small>Paso 3</small>Servicios</span></button></li>
+      <li><button type="button" data-s="4"><span><small>Paso 4</small>Tus datos</span></button></li>
+     </ol>
+     <p class="mini">Estimado: <b id="mini">—</b></p>
+
+     <div class="panel on" data-s="1">
+      <h3 tabindex="-1">¿Qué tipo de proyecto es?</h3><p class="hint">Cada tipo de edificio tiene necesidades distintas.</p>
+      <div class="opts" role="radiogroup" aria-label="Tipo de proyecto" id="tipos">
+       <label class="opt"><input type="radio" name="tipo" value="Centro comercial"><b>Centro comercial</b><span>Locales, patio de comidas y CCTV</span></label>
+       <label class="opt"><input type="radio" name="tipo" value="Oficinas"><b>Oficinas</b><span>Puestos de trabajo y salas</span></label>
+       <label class="opt"><input type="radio" name="tipo" value="Hospital o clínica"><b>Hospital o clínica</b><span>Áreas críticas y trabajo por fases</span></label>
+       <label class="opt"><input type="radio" name="tipo" value="Hotel"><b>Hotel</b><span>Habitaciones, WiFi y TV por IP</span></label>
+       <label class="opt"><input type="radio" name="tipo" value="Edificio residencial"><b>Edificio residencial</b><span>Apartamentos y áreas sociales</span></label>
+       <label class="opt"><input type="radio" name="tipo" value="Industria o bodega"><b>Industria o bodega</b><span>Naves, muelles y oficinas</span></label>
+      </div>
+      <span class="err" id="etipo" role="alert"></span>
+     </div>
+
+     <div class="panel" data-s="2">
+      <h3 tabindex="-1">¿De qué tamaño es?</h3><p class="hint">Un punto de red es una salida para un computador, teléfono, cámara o caja registradora.</p>
+      <div class="size"><output id="qout" for="qr qpts">100</output><span>puntos de red</span></div>
+      <input type="range" id="qr" min="10" max="2000" step="10" value="100" aria-label="Puntos de red">
+      <div class="chips" id="presets" aria-label="Tamaños de ejemplo"><button type="button" data-v="50">Local pequeño · 50</button><button type="button" data-v="150">Oficina · 150</button><button type="button" data-v="460">VERSALLES · 460</button><button type="button" data-v="1000">Torre · 1,000</button></div>
+      <div class="frow">
+       <div class="f"><label for="qpts">Número exacto de puntos</label><input id="qpts" type="number" min="1" max="5000" inputmode="numeric" value="100" required><span class="err"></span></div>
+       <div class="f"><label for="qn2">Niveles o pisos</label><input id="qn2" type="number" min="1" max="60" value="1" inputmode="numeric"></div>
+       <div class="f"><label for="qpl">Plazo deseado</label><select id="qpl"><option>Lo antes posible</option><option>En 1 a 2 meses</option><option>En 3 a 6 meses</option><option>Sin urgencia</option></select></div>
+      </div>
+     </div>
+
+     <div class="panel" data-s="3">
+      <h3 tabindex="-1">¿Qué más necesitas?</h3><p class="hint">La instalación base ya incluye lo esencial. Agrega solo lo que te haga falta.</p>
+      <div class="opts" id="addons">
+       <label class="opt lock sel"><input type="checkbox" checked disabled><b>Instalación base</b><span>Cat 6A, canalización, racks, certificación, rotulación y planos finales. Garantía de 15 años.</span><em>Incluido</em></label>
+       <label class="opt"><input type="checkbox" name="sv" value="Fibra OM3 entre cuartos"><b>Fibra OM3 entre cuartos</b><span>Backbone de 10 Gbps entre pisos o edificios.</span><em id="a-fibra">+ B/. 0</em></label>
+       <label class="opt"><input type="checkbox" name="sv" value="Garantía de 25 años"><b>Garantía de 25 años</b><span>Amplía la garantía del sistema de 15 a 25 años.</span><em id="a-gar">+ B/. 0</em></label>
+       <label class="opt"><input type="checkbox" name="sv" value="Mantenimiento anual"><b>Mantenimiento anual</b><span>Visitas preventivas y atención de incidencias.</span><em id="a-man">B/. 0 al año</em></label>
+      </div>
+     </div>
+
+     <div class="panel" data-s="4">
+      <h3 tabindex="-1">¿A dónde enviamos la propuesta?</h3><p class="hint">Te respondemos en un día hábil con una propuesta formal.</p>
+      <div class="frow">
+       <div class="f"><label for="qn">Nombre completo</label><input id="qn" autocomplete="name" required><span class="err"></span></div>
+       <div class="f"><label for="qc">Empresa (opcional)</label><input id="qc" autocomplete="organization"></div>
+       <div class="f"><label for="qe">Correo</label><input id="qe" type="email" autocomplete="email" required><span class="err"></span></div>
+       <div class="f"><label for="qt">Teléfono (opcional)</label><input id="qt" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="f"><label for="qm">Detalles adicionales (opcional)</label><textarea id="qm"></textarea></div>
+     </div>
+
+     <div class="wnav">
+      <button type="button" class="lnk bk" id="back" hidden>Atrás</button>
+      <span></span>
+      <button type="button" class="pill" id="nextBtn">Continuar</button>
+      <button type="submit" class="pill" id="sendBtn" hidden>Enviar solicitud</button>
+     </div>
+     <p class="fine">En este prototipo la solicitud se guarda solo en tu navegador y no se envía por correo.</p>
+    </form>
+    <div class="done" id="qdone" hidden role="status" tabindex="-1"></div>
+   </div>
+   <aside class="est rv" style="--d:.1s" aria-label="Tu estimado" aria-live="polite">
+    <h3>Tu estimado</h3>
+    <span class="big" id="test">—</span>
+    <small>Incluye ITBMS. Rango de −10% a +15% según el levantamiento en sitio.</small>
+    <div class="row2" style="margin-top:18px"><div><b id="tw">—</b><span>de ejecución</span></div><div><b id="tg">15 años</b><span>de garantía</span></div></div>
+    <dl id="brk"></dl>
+    <p class="inc"><b>Siempre incluido:</b> cableado Cat 6A, canalización y racks, certificación de cada enlace, rotulación y planos finales.</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section id="contacto" class="sec">
+ <div class="wrap">
+  <div class="center rv"><span class="eye">Contacto</span><h2>Hablemos.</h2><p class="sub">Escríbenos o llámanos. Respondemos en un día hábil.</p></div>
+  <div class="cgrid">
+   <div class="rv">
+    <ul class="info">
+     <li><span>Ubicación</span><b>Ciudad de Panamá</b></li>
+     <li><span>Correo</span><b>contacto@fibralink.com</b></li>
+     <li><span>Teléfono</span><b>+507 6459-2325</b></li>
+     <li><span>Horario</span><b>Lunes a viernes, 8:00 a 17:00</b></li>
+    </ul>
+    <h3 style="margin-bottom:8px">Preguntas frecuentes</h3>
+    <details><summary>¿Qué garantía tiene el trabajo?</summary><p>Garantía de sistema Panduit Certification Plus de 15, 20 o 25 años, según el paquete que elijas.</p></details>
+    <details><summary>¿Cuánto tarda una instalación?</summary><p>Depende del tamaño. Un proyecto de unos 460 puntos lo planificamos en 45 días hábiles.</p></details>
+    <details><summary>¿Pueden trabajar con el edificio abierto?</summary><p>Sí. Programamos por fases y en horarios que no afecten a tus clientes.</p></details>
+   </div>
+   <div class="rv" style="--d:.1s">
+    <form id="cf" class="card" style="background:var(--bg2)" novalidate>
+     <div class="f"><label for="cn">Nombre</label><input id="cn" autocomplete="name" required><span class="err"></span></div>
+     <div class="f"><label for="ce">Correo</label><input id="ce" type="email" autocomplete="email" required><span class="err"></span></div>
+     <div class="f"><label for="cm">Mensaje</label><textarea id="cm" required></textarea><span class="err"></span></div>
+     <button class="pill" type="submit">Enviar mensaje</button>
+    </form>
+    <div class="done" id="cdone" style="background:var(--bg2)" hidden role="status" tabindex="-1"></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><div class="sheet" id="sheet"></div></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada"><button class="x" id="lbx" type="button" aria-label="Cerrar">×</button><button class="nv pv" id="lbp" type="button" aria-label="Imagen anterior">‹</button><button class="nv nx" id="lbn" type="button" aria-label="Imagen siguiente">›</button><figure><img id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure></div>
+
+<footer>
+ <div class="wrap">
+  <div><b style="color:var(--fg)">Fibralink</b> · Infraestructura robusta, conexiones sin límites.</div>
+  <div class="fl"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#portafolio">Portafolio</a><a href="#nosotros">Nosotros</a><a href="#cotizacion">Cotización</a><a href="#contacto">Contacto</a></div>
+  <div>Prototipo académico de la Universidad Tecnológica de Panamá. Fibralink es una empresa ficticia creada para el proyecto final de Emprendimiento Tecnológico en Redes y Desarrollo Web. Los clientes y proyectos mostrados son ilustrativos.</div>
+ </div>
+</footer>
+
+<script src="js/Scrpt.js"></script>
+</body>
+</html>
